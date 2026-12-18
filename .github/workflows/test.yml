@@ -40,6 +40,9 @@ jobs:
           - os: macos-26
             compiler: clang
             variant: debug
+          - os: xcode-27
+            compiler: clang
+            variant: debug
           - os: windows-2025
             compiler: msvc
             variant: debug
